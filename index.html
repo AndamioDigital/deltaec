@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeltaEC, cálculo estructural</title>
+<meta name="description" content="Programa ecuatoriano para modelar, analizar y diseñar estructuras de hormigón, acero, madera y guadúa con la NEC, y entregar la memoria y los planos.">
+<meta property="og:title" content="DeltaEC, cálculo estructural">
+<meta property="og:description" content="Del modelo a la memoria y los planos, con la NEC.">
+<meta property="og:image" content="https://pcatagual-ux.github.io/deltaec/modelo.webp">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#inicio"><img src="deltaec.svg" alt="" width="34" height="34"><span>Delta<sup>EC</sup></span></a>
+  <nav aria-label="Secciones">
+    <a href="#trabajo">Qué hace</a>
+    <a href="#estructuras">Estructuras</a>
+    <a href="#normas">Normas</a>
+    <a href="#licencia">Licencia</a>
+    <a class="boton chico" href="#descargar">Descargar</a>
+  </nav>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="texto">
+    <h1>Del modelo a los planos, con las normas del Ecuador</h1>
+    <p>DeltaEC modela, analiza y diseña estructuras de hormigón, acero, madera y guadúa. Del mismo modelo salen la memoria de cálculo, los planos de armado y las cantidades de obra.</p>
+    <p class="acciones"><a class="boton" href="#descargar">Descargar para Windows</a> <span class="nota">Gratis, versión 4.2.2</span></p>
+  </div>
+  <img class="captura" src="modelo.webp" width="1600" height="956" alt="Un edificio de tres pisos con columnas rellenas y losa sobre deck, en la pantalla de modelo de DeltaEC">
+</section>
+
+<section class="ejes" id="trabajo" aria-label="Qué hace">
+  <article class="eje">
+    <span class="globo" aria-hidden="true">1</span>
+    <div class="texto">
+      <h2>Modela</h2>
+      <p>Empieza desde una de las 18 plantillas, dibuja con trazos en 3D o trae el dibujo de AutoCAD. Al importar, reconoce las columnas, los cordones y la celosía de una cercha.</p>
+      <p>También abre modelos de ETABS y SAP2000.</p>
+    </div>
+    <img class="captura" loading="lazy" src="cubierta.webp" width="1600" height="956" alt="Cubierta de acero a dos aguas con correas, cerchas, riostras y zapatas">
+  </article>
+  <article class="eje">
+    <span class="globo" aria-hidden="true">2</span>
+    <div class="texto">
+      <h2>Analiza</h2>
+      <p>Carga muerta, viva, viento y sismo con el espectro de la NEC, modos de vibración, derivas y pandeo del conjunto. Los diagramas se leen sobre la estructura, barra por barra.</p>
+    </div>
+    <img class="captura" loading="lazy" src="resultados.webp" width="1600" height="956" alt="Diagrama de momentos sobre las barras de una cubierta en 3D">
+  </article>
+  <article class="eje">
+    <span class="globo" aria-hidden="true">3</span>
+    <div class="texto">
+      <h2>Diseña</h2>
+      <p>Revisa cada elemento en cada combinación y muestra cuánto de su capacidad usa y qué revisión lo gobierna. Lo que no se pudo calcular lo dice, y no lo da por bueno.</p>
+    </div>
+    <img class="captura" loading="lazy" src="diseno.webp" width="1600" height="956" alt="Elevación de un pórtico con la relación entre demanda y capacidad de cada viga y columna">
+  </article>
+  <article class="eje">
+    <span class="globo" aria-hidden="true">4</span>
+    <div class="texto">
+      <h2>Resuelve las uniones</h2>
+      <p>Placas base, cartelas, pernos y soldaduras, revisados con las fuerzas que ocurren juntas. Cada nudo se edita en 3D.</p>
+    </div>
+    <img class="captura" loading="lazy" src="conexiones.webp" width="1600" height="956" alt="Placa base con sus pernos de anclaje y una riostra soldada con cartela, en 3D">
+  </article>
+  <article class="eje">
+    <span class="globo" aria-hidden="true">5</span>
+    <div class="texto">
+      <h2>Arma el refuerzo</h2>
+      <p>Las varillas, los estribos y las mallas se ven en su sitio, por piso, por eje o pieza por pieza. Son las mismas que salen en los planos y en la planilla de acero.</p>
+    </div>
+    <img class="captura" loading="lazy" src="armado.webp" width="1600" height="956" alt="Vivienda de dos pisos con todas sus varillas en 3D">
+  </article>
+  <article class="eje">
+    <span class="globo" aria-hidden="true">6</span>
+    <div class="texto">
+      <h2>Entrega</h2>
+      <p>Memoria de cálculo en Word y PDF con tu logo y tus firmas, planos en PDF y DXF, y cantidades de obra en Excel. Admite firma electrónica.</p>
+    </div>
+    <img class="captura" loading="lazy" src="planos.webp" width="1600" height="956" alt="Lámina con el armado de vigas, columnas y zapatas">
+  </article>
+</section>
+
+<section class="franja" id="existente">
+  <div class="texto">
+    <h2>Edificaciones existentes</h2>
+    <p>Un recorrido propio de cinco etapas: levantamiento, armado existente, evaluación, intervención y entrega. Revisa cada pieza con el refuerzo que tiene y compara alternativas de reforzamiento, con su peso y su costo.</p>
+  </div>
+  <img class="captura" loading="lazy" src="existente.webp" width="1600" height="956" alt="Primera etapa de una edificación existente, con el modelo y sus elementos">
+</section>
+
+<section class="listas">
+  <div id="estructuras">
+    <h2>Estructuras que resuelve</h2>
+    <dl>
+      <dt>Edificios</dt><dd>Aporticados, con muros, con sótano, mixtos, con aisladores y con disipadores</dd>
+      <dt>Viviendas</dt><dd>NEC-SE-VIVIENDA, madera y guadúa</dd>
+      <dt>Cubiertas</dt><dd>De acero, madera o guadúa, y cubiertas de cancha</dd>
+      <dt>Contención</dt><dd>Muros en voladizo y gaviones</dd>
+      <dt>Agua</dt><dd>Cisternas, torres de tanque y tanques elevados</dd>
+      <dt>Cimentación</dt><dd>Zapatas aisladas y corridas, losas, pilotes y vigas de amarre</dd>
+    </dl>
+  </div>
+  <div id="normas">
+    <h2>Normas</h2>
+    <dl>
+      <dt>NEC-15</dt><dd>Cargas, sismo, hormigón, acero, madera, guadúa, vivienda y cimentaciones</dd>
+      <dt>ACI 318-25</dt><dd>Hormigón y anclajes</dd>
+      <dt>ACI 350-06</dt><dd>Estructuras que contienen agua</dd>
+      <dt>AISC 360-22</dt><dd>Acero estructural</dd>
+      <dt>AISC 341-16</dt><dd>Requisitos sísmicos del acero</dd>
+    </dl>
+    <p>El análisis se contrasta con SAP2000 y ETABS.</p>
+  </div>
+</section>
+
+<section class="descarga" id="descargar">
+  <div class="texto">
+    <h2>Descargar DeltaEC 4.2.2</h2>
+    <p>Para Windows 10 y 11 de 64 bits. El archivo pesa unos 200 MB.</p>
+    <p class="acciones"><a class="boton claro" id="b-descarga" href="https://github.com/pcatagual-ux/deltaec/releases/download/v4.2.2/DeltaEC-4.2.2.zip">Descargar para Windows</a></p>
+  </div>
+  <ol>
+    <li>Descomprime toda la carpeta y abre <b>EstructuraEC.exe</b>, el que está junto a LEEME.txt.</li>
+    <li>Si Windows avisa que no conoce al editor, pulsa <b>Más información</b> y <b>Ejecutar de todas formas</b>. El programa todavía no tiene certificado de editor.</li>
+    <li>La primera vez muestra el código de tu equipo. <a href="#licencia">Envíalo para recibir tu licencia</a>, que no tiene costo.</li>
+    <li>Las versiones nuevas se instalan solas y entran la próxima vez que lo abras.</li>
+  </ol>
+</section>
+
+<section class="licencia" id="licencia">
+  <div class="texto">
+    <h2>Solicitar licencia</h2>
+    <p>Abre DeltaEC, copia el código de equipo que muestra y envíalo con estos datos. Recibirás un archivo de licencia para ese equipo.</p>
+    <p class="nota">Tus datos solo se usan para darte la licencia. La página no los guarda.</p>
+  </div>
+  <form id="f-licencia" novalidate>
+    <label>Nombre y apellido<input name="nombre" autocomplete="name" required></label>
+    <label>Tu correo<input name="correo" type="email" autocomplete="email" required></label>
+    <label>Institución u oficina <span>(opcional)</span><input name="institucion" autocomplete="organization"></label>
+    <label>Código de equipo<input name="codigo" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" required></label>
+    <label class="ancho">Para qué lo vas a usar <span>(opcional)</span><textarea name="uso" rows="3"></textarea></label>
+    <p class="error ancho" id="falta" role="alert" hidden></p>
+    <p class="acciones ancho"><button class="boton" type="submit">Preparar correo</button> <button class="simple" type="button" id="copiar">Copiar los datos</button></p>
+    <p class="nota ancho" id="aviso" role="status">Se abre tu programa de correo con el mensaje listo. Solo tienes que enviarlo.</p>
+  </form>
+</section>
+
+<section class="condiciones">
+  <h2>Condiciones de uso</h2>
+  <p>DeltaEC se entrega gratis para trabajo profesional, enseñanza e investigación. No se permite venderlo ni redistribuirlo con cobro.</p>
+  <p>Es una herramienta de apoyo. Quien firma el proyecto revisa los datos, los resultados y su aplicación a cada caso, y responde por el diseño.</p>
+  <p>El motor de análisis es <a href="https://opensees.berkeley.edu">OpenSees</a>, de la Universidad de California, por medio de <a href="https://github.com/zhuminjie/OpenSeesPy">OpenSeesPy</a>. Los dos conservan sus derechos y sus licencias. SAP2000 y ETABS son marcas de Computers and Structures, Inc., y AutoCAD, de Autodesk, Inc.</p>
+</section>
+</main>
+
+<footer>
+  <span>DeltaEC es un programa de Andamio Digital, Ecuador.</span>
+  <a href="https://github.com/pcatagual-ux/deltaec-actualizaciones/releases">Versiones publicadas</a>
+</footer>
+<script src="licencia.js"></script>
+</body>
+</html>
